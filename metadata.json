@@ -1,0 +1,7 @@
+{
+  "name": "Evidence Companion",
+  "description": "A scholarly digital companion for Josh McDowell's 'Evidence That Demands a Verdict', featuring AI-powered apologetics, manuscript analysis, and historical evidence tracking.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
